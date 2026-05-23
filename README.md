@@ -9,10 +9,10 @@ Perfect for toggles, tabs, card flips, and any UI that "turns" between faces.
 
 | Package | Description | README |
 | --- | --- | --- |
-| `@turnbox/dom` | Vanilla JS. Provides `createTurnBox()` | [Details](packages/dom/README.md) |
-| `@turnbox/react` | React hook and compound component | [Details](packages/react/README.md) |
-| `@turnbox/vue` | Vue composable and compound component | [Details](packages/vue/README.md) |
-| `@turnbox/core` | Pure functions (no DOM dependency). For custom renderers | [Details](packages/core/README.md) |
+| `@synpuls/turnbox-dom` | Vanilla JS. Provides `createTurnBox()` | [Details](packages/dom/README.md) |
+| `@synpuls/turnbox-react` | React hook and compound component | [Details](packages/react/README.md) |
+| `@synpuls/turnbox-vue` | Vue composable and compound component | [Details](packages/vue/README.md) |
+| `@synpuls/turnbox-core` | Pure functions (no DOM dependency). For custom renderers | [Details](packages/core/README.md) |
 
 ---
 
@@ -20,13 +20,13 @@ Perfect for toggles, tabs, card flips, and any UI that "turns" between faces.
 
 ```bash
 # Vanilla JS
-npm install @turnbox/dom
+npm install @synpuls/turnbox-dom
 
 # React
-npm install @turnbox/react
+npm install @synpuls/turnbox-react
 
 # Vue
-npm install @turnbox/vue
+npm install @synpuls/turnbox-vue
 ```
 
 ---
@@ -45,7 +45,7 @@ npm install @turnbox/vue
 ```
 
 ```js
-import { createTurnBox } from "@turnbox/dom";
+import { createTurnBox } from "@synpuls/turnbox-dom";
 
 const box = createTurnBox(document.getElementById("box"), {
   faces: 4,
@@ -60,7 +60,7 @@ box.goTo(3);   // jump to face 3
 ### React
 
 ```tsx
-import { TurnBox } from "@turnbox/react";
+import { TurnBox } from "@synpuls/turnbox-react";
 
 const FlipCard = () => (
   <TurnBox.Root faces={4} duration={400}>
@@ -93,7 +93,7 @@ const FlipCard = () => (
 </template>
 
 <script setup>
-import { TurnBox } from "@turnbox/vue";
+import { TurnBox } from "@synpuls/turnbox-vue";
 </script>
 ```
 

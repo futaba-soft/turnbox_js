@@ -1,8 +1,8 @@
 import { vi } from "vitest";
 import { defineComponent, h, nextTick, shallowRef } from "vue";
 import { mount } from "@vue/test-utils";
-import { TurnBox } from "@turnbox/vue";
-import type { TurnBoxRootHandle } from "@turnbox/vue";
+import { TurnBox } from "@synpuls/turnbox-vue";
+import type { TurnBoxRootHandle } from "@synpuls/turnbox-vue";
 import type { TurnBoxTestAdapter, CreateAdapterOptions } from "../suite/adapter.js";
 
 export const createVueComponentAdapter = (options: CreateAdapterOptions): TurnBoxTestAdapter => {

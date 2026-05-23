@@ -8,7 +8,7 @@ import {
   VIRTUAL_NEXT_WRAP,
   type TurnBoxOptions,
   type NormalizedOptions,
-} from "@turnbox/core/internal";
+} from "@synpuls/turnbox-core/internal";
 import { toTransformString } from "./css.js";
 
 export type TurnBoxInstance = {

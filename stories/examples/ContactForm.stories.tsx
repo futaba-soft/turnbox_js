@@ -1,7 +1,7 @@
 import React, { useRef, useState } from "react";
 import type { Meta, StoryObj } from "@storybook/react";
-import { TurnBox } from "@turnbox/react";
-import type { TurnBoxRootHandle } from "@turnbox/react";
+import { TurnBox } from "@synpuls/turnbox-react";
+import type { TurnBoxRootHandle } from "@synpuls/turnbox-react";
 
 const inputStyle: React.CSSProperties = {
   width: "65%",

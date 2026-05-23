@@ -1,5 +1,5 @@
 import { createContext, useContext } from "react";
-import type { NormalizedOptions } from "@turnbox/core";
+import type { NormalizedOptions } from "@synpuls/turnbox-core";
 
 export type AnimationPhase =
   | { kind: "idle" }

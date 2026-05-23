@@ -1,5 +1,5 @@
-// Public API — intended for users of @turnbox/dom, @turnbox/react, @turnbox/vue,
-// and authors building custom renderers on top of @turnbox/core.
+// Public API — intended for users of @synpuls/turnbox-dom, @synpuls/turnbox-react, @synpuls/turnbox-vue,
+// and authors building custom renderers on top of @synpuls/turnbox-core.
 
 // Option types
 export type { Axis, Direction, AnimationType, FaceCount, TurnBoxOptions } from "./types.js";

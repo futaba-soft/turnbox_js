@@ -1,7 +1,7 @@
 import React, { useCallback, useEffect, useImperativeHandle, useMemo, useReducer, useRef } from "react";
-import { normalizeOptions, calcFaceTransform, DEFAULT_SIZE, DEFAULT_HEIGHT } from "@turnbox/core";
-import type { TurnBoxOptions, NormalizedOptions } from "@turnbox/core";
-import { resolveTransition } from "@turnbox/core/internal";
+import { normalizeOptions, calcFaceTransform, DEFAULT_SIZE, DEFAULT_HEIGHT } from "@synpuls/turnbox-core";
+import type { TurnBoxOptions, NormalizedOptions } from "@synpuls/turnbox-core";
+import { resolveTransition } from "@synpuls/turnbox-core/internal";
 import { TurnBoxContext } from "./context.js";
 import { toTransformString } from "./utils.js";
 import { Face } from "./Face.js";

@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { createTurnBox, type TurnBoxInstance } from "@turnbox/dom";
-import type { TurnBoxOptions } from "@turnbox/core";
+import { createTurnBox, type TurnBoxInstance } from "@synpuls/turnbox-dom";
+import type { TurnBoxOptions } from "@synpuls/turnbox-core";
 
 export type UseTurnBoxReturn = {
   containerRef: React.RefObject<HTMLElement | null>;
