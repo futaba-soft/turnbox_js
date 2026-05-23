@@ -4,7 +4,7 @@ CSS3 3D box-flip animation library for Vanilla JS, React, and Vue.
 
 > Modern monorepo reimplementation of the jQuery plugin originally published at [nohtcoltd/turnbox_js](https://github.com/nohtcoltd/turnbox_js).
 
-**[Demo →](https://synpuls.github.io/turnbox)**
+**[Demo](https://synpuls.github.io/turnbox)**
 
 ## Packages
 
