@@ -61,16 +61,16 @@ importers:
 
   packages/dom:
     dependencies:
-      '@turnbox/core':
+      '@synpuls/turnbox-core':
         specifier: workspace:*
         version: link:../core
 
   packages/react:
     dependencies:
-      '@turnbox/core':
+      '@synpuls/turnbox-core':
         specifier: workspace:^
         version: link:../core
-      '@turnbox/dom':
+      '@synpuls/turnbox-dom':
         specifier: workspace:*
         version: link:../dom
     devDependencies:
@@ -86,10 +86,10 @@ importers:
 
   packages/vue:
     dependencies:
-      '@turnbox/core':
+      '@synpuls/turnbox-core':
         specifier: workspace:^
         version: link:../core
-      '@turnbox/dom':
+      '@synpuls/turnbox-dom':
         specifier: workspace:*
         version: link:../dom
     devDependencies:
