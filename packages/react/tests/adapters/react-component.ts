@@ -4,7 +4,7 @@ import { createRoot, type Root } from "react-dom/client";
 import { act } from "react";
 import { TurnBox } from "@synpuls/turnbox-react";
 import type { TurnBoxRootHandle } from "@synpuls/turnbox-react";
-import type { TurnBoxTestAdapter, CreateAdapterOptions } from "../../../../tests/suite/adapter.js";
+import type { TurnBoxTestAdapter, CreateAdapterOptions } from "../../../../tests/adapter.js";
 
 export const createReactComponentAdapter = (options: CreateAdapterOptions): TurnBoxTestAdapter => {
   const { faces, withFocusableChildren, reduceAnimation, ...rest } = options;
