@@ -13,7 +13,7 @@ import {
   type VNode,
   type PropType,
 } from "vue";
-import { normalizeOptions, calcFaceTransform, DEFAULT_SIZE, DEFAULT_HEIGHT } from "@synpuls/turnbox-core";
+import { normalizeOptions, DEFAULT_SIZE, DEFAULT_HEIGHT } from "@synpuls/turnbox-core";
 import type { NormalizedOptions } from "@synpuls/turnbox-core";
 import { resolveTransition, FOCUSABLE } from "@synpuls/turnbox-core/internal";
 import { TurnBoxContextKey } from "./context.js";
