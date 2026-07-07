@@ -19,9 +19,7 @@ import {
   INITIAL_STATE,
   reducer,
   toPhase,
-  buildGoStepAction,
-  buildGoInstantAction,
-  resolveNavigation,
+  planNavigation,
   buildDrainResult,
 } from "@synpuls/turnbox-core/internal";
 import type { TurnBoxState, TurnBoxAction, PendingNav } from "@synpuls/turnbox-core/internal";
@@ -184,24 +182,24 @@ export const Root = defineComponent({
         }
       };
 
-      let decision = resolveNavigation(machineState.value, rawTarget, opts.value, animation);
-      if (decision.kind === "noop") return;
-      if (decision.kind === "enqueue") {
-        dispatch({ type: "ENQUEUE", nav: decision.nav });
+      let plan = planNavigation(machineState.value, rawTarget, opts.value, animation);
+      if (plan.effect === "noop") return;
+      if (plan.effect === "enqueue") {
+        dispatch(plan.action);
         return;
       }
-      if (decision.kind === "abort") {
+      if (plan.effect === "abort") {
         abortAnimation();
-        decision = resolveNavigation(machineState.value, rawTarget, opts.value, animation);
-        if (decision.kind !== "go") return;
+        plan = planNavigation(machineState.value, rawTarget, opts.value, animation);
+        if (plan.effect !== "animate" && plan.effect !== "instant") return;
       }
 
-      const { from, to, doAnimate } = decision;
+      const { from, to } = plan;
       const time = opts.value.duration + opts.value.delay;
       props.onChange?.(to);
 
-      if (!doAnimate) {
-        dispatch(buildGoInstantAction(to, from)); // → settling, shownFaces = {to}
+      if (plan.effect === "instant") {
+        dispatch(plan.action); // → settling, shownFaces = {to}
         addTimeout(() => {
           const pendingQueue: PendingNav[] =
             machineState.value.kind === "settling" ? [...machineState.value.queue] : [];
@@ -213,7 +211,7 @@ export const Root = defineComponent({
         return;
       }
 
-      dispatch(buildGoStepAction(to, from)); // → animating, shownFaces = {from, to}
+      dispatch(plan.action); // → animating, shownFaces = {from, to}
       // phase = "animating" is now derived from machineState → CSS transitions applied
 
       if (fromQueue) {
@@ -267,7 +265,9 @@ export const Root = defineComponent({
 
     expose({
       goTo,
-      getCurrentFace: () => displayFace.value,
+      // Logical target, not the rAF-held displayFace (which reads "from" for one frame) —
+      // consistent with next()/prev() stepping from machineState.displayFace.
+      getCurrentFace: () => machineState.value.displayFace,
       isAnimating: () => machineState.value.kind !== "idle",
       next,
       prev,

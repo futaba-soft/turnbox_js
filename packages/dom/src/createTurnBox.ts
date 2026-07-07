@@ -4,9 +4,7 @@ import {
   FOCUSABLE,
   INITIAL_STATE,
   reducer,
-  buildGoStepAction,
-  buildGoInstantAction,
-  resolveNavigation,
+  planNavigation,
   buildDrainResult,
   type TurnBoxOptions,
   type NormalizedOptions,
@@ -213,27 +211,25 @@ export const createTurnBox = (container: HTMLElement, options: DomOptions): Turn
   };
 
   const animate = (rawTarget: number, animationFlag: boolean): void => {
-    let decision = resolveNavigation(state, rawTarget, opts, animationFlag);
-    if (decision.kind === "noop") return;
-    if (decision.kind === "enqueue") {
-      dispatch({ type: "ENQUEUE", nav: decision.nav });
+    let plan = planNavigation(state, rawTarget, opts, animationFlag);
+    if (plan.effect === "noop") return;
+    if (plan.effect === "enqueue") {
+      dispatch(plan.action);
       return;
     }
-    if (decision.kind === "abort") {
+    if (plan.effect === "abort") {
       abortAnimation();
-      decision = resolveNavigation(state, rawTarget, opts, animationFlag);
-      if (decision.kind !== "go") return;
+      plan = planNavigation(state, rawTarget, opts, animationFlag);
+      if (plan.effect !== "animate" && plan.effect !== "instant") return;
     }
 
-    const { from, to, doAnimate } = decision;
+    const { to } = plan;
+    const doAnimate = plan.effect === "animate";
     const time = opts.duration + opts.delay;
     options.onChange?.(to);
 
-    if (doAnimate) {
-      dispatch(buildGoStepAction(to, from)); // shownFaces = {from, to}
-    } else {
-      dispatch(buildGoInstantAction(to, from)); // shownFaces = {to}
-    }
+    dispatch(plan.action); // GO_STEP (shownFaces {from,to}) or GO_INSTANT (shownFaces {to})
+
     if (doAnimate) {
       // turnBoxShow is added early to prevent a paint flash between this task and
       // step()'s setTimeout task. a11y (aria-hidden/inert) for the to-face is deferred
@@ -304,7 +300,9 @@ export const createTurnBox = (container: HTMLElement, options: DomOptions): Turn
     prev() {
       animate(state.displayFace - 1, true);
     },
-    getCurrentFace: () => currentFace,
+    // Logical target (the face navigation is heading to), not the DOM-committed face —
+    // consistent with next()/prev() stepping from state.displayFace. See current-face-contract.suite.
+    getCurrentFace: () => state.displayFace,
     isAnimating: () => state.kind !== "idle",
     destroy() {
       for (const id of pendingTimers) clearTimeout(id);

@@ -94,12 +94,15 @@ describe("Vue SSR: renderToString + client mount", () => {
       wrapper.unmount();
     });
 
-    it("prev() on face 1 is a no-op", async () => {
+    it("prev() on face 1 wraps to face 4 (type real)", async () => {
+      // getCurrentFace() reports the logical target: for 4-face type:real, face1 PREV wraps to
+      // face4 (virtual face 0 → 4). The old rAF-held semantics returned 1 mid-flight, which
+      // made this read like a no-op — it never was one.
       const { TestComponent, rootHandle } = makeTestComponent(4);
       const wrapper = mount(TestComponent, { attachTo: document.body });
       rootHandle.value?.prev();
       await nextTick();
-      expect(rootHandle.value?.getCurrentFace()).toBe(1);
+      expect(rootHandle.value?.getCurrentFace()).toBe(4);
       wrapper.unmount();
     });
   });

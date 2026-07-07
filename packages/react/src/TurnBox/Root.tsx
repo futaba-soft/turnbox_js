@@ -1,12 +1,12 @@
 import React, { useCallback, useEffect, useImperativeHandle, useMemo, useReducer, useRef, useState } from "react";
 import { normalizeOptions, DEFAULT_SIZE, DEFAULT_HEIGHT } from "@synpuls/turnbox-core";
 import type { TurnBoxOptions, NormalizedOptions } from "@synpuls/turnbox-core";
-import { FOCUSABLE, resolveNavigation, buildDrainResult } from "@synpuls/turnbox-core/internal";
+import { FOCUSABLE, planNavigation, buildDrainResult } from "@synpuls/turnbox-core/internal";
 import { TurnBoxContext } from "./context.js";
 import { useTurnBoxConfig } from "./ConfigContext.js";
 import { Face } from "./Face.js";
-import { reducer, toPhase, INITIAL_STATE, buildGoInstantAction, buildGoStepAction } from "./reducer.js";
-import type { TurnBoxState, TurnBoxAction, PendingNav } from "./reducer.js";
+import { reducer, toPhase, INITIAL_STATE } from "./stateMachine.js";
+import type { TurnBoxState, TurnBoxAction, PendingNav } from "./stateMachine.js";
 
 const calcContainerDynStyle = (state: TurnBoxState, opts: NormalizedOptions): React.CSSProperties => {
   const { geometry } = opts;
@@ -205,29 +205,29 @@ export const Root = React.forwardRef<TurnBoxRootHandle, RootProps>(
           }
         };
 
-        let decision = resolveNavigation(stateRef.current, rawTarget, opts, animation);
-        if (decision.kind === "noop") return;
-        if (decision.kind === "enqueue") {
-          dispatchAndSync({ type: "ENQUEUE", nav: decision.nav });
+        let plan = planNavigation(stateRef.current, rawTarget, opts, animation);
+        if (plan.effect === "noop") return;
+        if (plan.effect === "enqueue") {
+          dispatchAndSync(plan.action);
           return;
         }
-        if (decision.kind === "abort") {
+        if (plan.effect === "abort") {
           // Do NOT call cancelFaceAnimations() here — the new animation's CSS transition will
           // use the compositor mid-value as before-change style for smooth reversal.
           // anim.cancel() belongs only in the completion cleanup timer.
           for (const id of pendingTimers.current) clearTimeout(id);
           pendingTimers.current = [];
           dispatchAndSync({ type: "ABORT", displayFace: stateRef.current.displayFace });
-          decision = resolveNavigation(stateRef.current, rawTarget, opts, animation);
-          if (decision.kind !== "go") return;
+          plan = planNavigation(stateRef.current, rawTarget, opts, animation);
+          if (plan.effect !== "animate" && plan.effect !== "instant") return;
         }
 
-        const { from: fromFace, to, doAnimate } = decision;
+        const { to } = plan;
         const time = opts.duration + opts.delay;
         onChangeRef.current?.(to);
 
-        if (!doAnimate) {
-          dispatchAndSync(buildGoInstantAction(to, fromFace));
+        if (plan.effect === "instant") {
+          dispatchAndSync(plan.action);
           addTimeout(() => {
             const currentState = stateRef.current;
             const pendingQueue: PendingNav[] = currentState.kind === "settling" ? [...currentState.queue] : [];
@@ -237,7 +237,7 @@ export const Root = React.forwardRef<TurnBoxRootHandle, RootProps>(
           }, time);
           return;
         }
-        dispatchAndSync(buildGoStepAction(to, fromFace));
+        dispatchAndSync(plan.action);
         addTimeout(() => {
           cancelFaceAnimations();
           const currentState = stateRef.current;
