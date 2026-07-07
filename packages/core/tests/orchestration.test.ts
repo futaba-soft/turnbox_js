@@ -6,6 +6,7 @@ import {
   buildGoStepAction,
   buildGoInstantAction,
   resolveNavigation,
+  planNavigation,
   buildDrainResult,
 } from "@synpuls/turnbox-core/internal";
 import type { TurnBoxState } from "@synpuls/turnbox-core/internal";
@@ -89,6 +90,52 @@ describe("resolveNavigation — settling state", () => {
 
   it("returns noop when target equals current displayFace", () => {
     expect(resolveNavigation(settling1to2(), 2, opts, true)).toEqual({ kind: "noop" });
+  });
+});
+
+// ─── planNavigation ───────────────────────────────────────────────────────────
+
+describe("planNavigation", () => {
+  it("noop → { effect: 'noop' }", () => {
+    expect(planNavigation(idleAtFace1(), 1, opts, true)).toEqual({ effect: "noop" });
+  });
+
+  it("idle + animated adjacent → animate with a GO_STEP action", () => {
+    expect(planNavigation(idleAtFace1(), 2, opts, true)).toEqual({
+      effect: "animate",
+      from: 1,
+      to: 2,
+      action: buildGoStepAction(2, 1),
+    });
+  });
+
+  it("idle + instant → instant with a GO_INSTANT action", () => {
+    expect(planNavigation(idleAtFace2(), 3, opts, false)).toEqual({
+      effect: "instant",
+      from: 2,
+      to: 3,
+      action: buildGoInstantAction(3, 2),
+    });
+  });
+
+  it("animating + new face → enqueue with an ENQUEUE action", () => {
+    expect(planNavigation(animating1to2(), 3, opts, true)).toEqual({
+      effect: "enqueue",
+      action: { type: "ENQUEUE", nav: { face: 3, animation: true } },
+    });
+  });
+
+  it("animating + reverse (target === from) → { effect: 'abort' }", () => {
+    expect(planNavigation(animating1to2(), 1, opts, true)).toEqual({ effect: "abort" });
+  });
+
+  it("carries the exact reducer action resolveNavigation implies", () => {
+    // animate action must set shownFaces = {from, to}; instant must set {to}
+    const animate = planNavigation(idleAtFace1(), 2, opts, true);
+    const instant = planNavigation(idleAtFace2(), 3, opts, false);
+    if (animate.effect !== "animate" || instant.effect !== "instant") throw new Error("unexpected effect");
+    expect(reducer(idleAtFace1(), animate.action).shownFaces).toEqual(new Set([1, 2]));
+    expect(reducer(idleAtFace2(), instant.action).shownFaces).toEqual(new Set([3]));
   });
 });
 
