@@ -7,6 +7,19 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.5.0] — 2026-07-14
+
+### Added
+
+- **Shared navigation planning**: added `planNavigation` to the core internal API so every renderer uses the same decision-to-action mapping
+- **Real-browser regression coverage**: added Playwright tests for animation flashes, transform interpolation, and height snapping
+- **Current-face contract tests**: added shared DOM, React, and Vue coverage for the logical target reported during navigation
+
+### Changed
+
+- **Consistent current-face semantics**: DOM, React, and Vue now report the logical navigation target from `getCurrentFace()` while a transition is in progress
+- Updated development dependencies and React 18 compatibility coverage
+
 ## [0.4.0] — 2026-05-28
 
 ### Changed
@@ -62,10 +75,11 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 - `@synpuls/turnbox-vue` — Vue compound component (`TurnBox.Root / Face / Button`) and `useTurnBox` composable
 - `@synpuls/turnbox-core` — Pure geometry and navigation functions for custom renderers
 
-[Unreleased]: https://github.com/nohtcoltd/turnbox_js/compare/v0.4.0...HEAD
-[0.4.0]: https://github.com/nohtcoltd/turnbox_js/compare/v0.3.0...v0.4.0
-[0.3.0]: https://github.com/nohtcoltd/turnbox_js/compare/v0.2.2...v0.3.0
-[0.2.2]: https://github.com/nohtcoltd/turnbox_js/compare/v0.2.1...v0.2.2
-[0.2.1]: https://github.com/nohtcoltd/turnbox_js/compare/v0.2.0...v0.2.1
-[0.2.0]: https://github.com/nohtcoltd/turnbox_js/compare/v0.1.0...v0.2.0
-[0.1.0]: https://github.com/nohtcoltd/turnbox_js/releases/tag/v0.1.0
+[Unreleased]: https://github.com/synpuls/turnbox/compare/v0.5.0...HEAD
+[0.5.0]: https://github.com/synpuls/turnbox/compare/v0.4.0...v0.5.0
+[0.4.0]: https://github.com/synpuls/turnbox/compare/v0.3.0...v0.4.0
+[0.3.0]: https://github.com/synpuls/turnbox/compare/v0.2.2...v0.3.0
+[0.2.2]: https://github.com/synpuls/turnbox/compare/v0.2.1...v0.2.2
+[0.2.1]: https://github.com/synpuls/turnbox/compare/v0.2.0...v0.2.1
+[0.2.0]: https://github.com/synpuls/turnbox/compare/v0.1.0...v0.2.0
+[0.1.0]: https://github.com/synpuls/turnbox/releases/tag/v0.1.0

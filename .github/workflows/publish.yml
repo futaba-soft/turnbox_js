@@ -1,0 +1,43 @@
+name: Publish packages
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: npm-publish
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: npm-production
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
+      - uses: pnpm/action-setup@b906affcce14559ad1aafd4ab0e942779e9f58b1 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 22
+          registry-url: https://registry.npmjs.org
+          cache: pnpm
+      - run: npm install --global npm@latest
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm prerelease
+      - run: pnpm exec playwright install --with-deps chromium
+      - run: pnpm test:e2e
+      - run: mkdir release-artifacts
+      - run: pnpm pack --pack-destination ../../release-artifacts
+        working-directory: packages/core
+      - run: pnpm pack --pack-destination ../../release-artifacts
+        working-directory: packages/dom
+      - run: pnpm pack --pack-destination ../../release-artifacts
+        working-directory: packages/react
+      - run: pnpm pack --pack-destination ../../release-artifacts
+        working-directory: packages/vue
+      - run: npm publish release-artifacts/synpuls-turnbox-core-*.tgz --access public
+      - run: npm publish release-artifacts/synpuls-turnbox-dom-*.tgz --access public
+      - run: npm publish release-artifacts/synpuls-turnbox-react-*.tgz --access public
+      - run: npm publish release-artifacts/synpuls-turnbox-vue-*.tgz --access public
