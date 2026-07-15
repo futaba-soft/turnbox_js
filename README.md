@@ -6,7 +6,7 @@ Flat design UI to perform 3D animation — for Vanilla JS, React, and Vue.
 
 <img width="214" height="206" alt="turnbox" src="https://github.com/user-attachments/assets/10c33429-6819-433e-82c6-da3aba6af580" />
 
-**[Demo](https://synpuls.github.io/turnbox)**
+**[Demo](https://synpuls.github.io/turnbox_js)**
 
 ## Packages
 
