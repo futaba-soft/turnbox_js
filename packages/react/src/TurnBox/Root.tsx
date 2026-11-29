@@ -1,7 +1,7 @@
 import React, { useCallback, useEffect, useImperativeHandle, useMemo, useReducer, useRef, useState } from "react";
-import { normalizeOptions, DEFAULT_SIZE, DEFAULT_HEIGHT } from "@synpuls/turnbox-core";
-import type { TurnBoxOptions, NormalizedOptions } from "@synpuls/turnbox-core";
-import { FOCUSABLE, planNavigation, buildDrainResult } from "@synpuls/turnbox-core/internal";
+import { normalizeOptions, DEFAULT_SIZE, DEFAULT_HEIGHT } from "@futaba-soft/turnbox-core";
+import type { TurnBoxOptions, NormalizedOptions } from "@futaba-soft/turnbox-core";
+import { FOCUSABLE, planNavigation, buildDrainResult } from "@futaba-soft/turnbox-core/internal";
 import { TurnBoxContext } from "./context.js";
 import { useTurnBoxConfig } from "./ConfigContext.js";
 import { Face } from "./Face.js";

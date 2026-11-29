@@ -1,8 +1,8 @@
 import { describe, it, expect, beforeEach, afterEach, vi } from "vitest";
 import { defineComponent, Fragment, h, nextTick, shallowRef } from "vue";
 import { mount } from "@vue/test-utils";
-import { TurnBox } from "@synpuls/turnbox-vue";
-import type { TurnBoxRootHandle } from "@synpuls/turnbox-vue";
+import { TurnBox } from "@futaba-soft/turnbox-vue";
+import type { TurnBoxRootHandle } from "@futaba-soft/turnbox-vue";
 import { useTurnBoxContext } from "../src/TurnBox/context.js";
 
 beforeEach(() => {

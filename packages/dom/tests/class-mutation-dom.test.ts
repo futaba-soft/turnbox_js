@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeEach, afterEach, vi } from "vitest";
-import { createTurnBox } from "@synpuls/turnbox-dom";
+import { createTurnBox } from "@futaba-soft/turnbox-dom";
 
 // ── setCurrentFace: same-value guard ──────────────────────────────────────────
 // abortAnimation() calls setCurrentFace(state.displayFace) unconditionally.

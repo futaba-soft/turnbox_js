@@ -1,5 +1,5 @@
 {
-  "name": "@synpuls/turnbox-core",
+  "name": "@futaba-soft/turnbox-core",
   "version": "0.5.0",
   "description": "Core logic for TurnBox — pure functions for 3D box animation geometry, state, and transitions (no DOM dependency)",
   "keywords": [
@@ -11,15 +11,15 @@
     "pure"
   ],
   "license": "MIT",
-  "author": "synpuls",
+  "author": "futaba-soft",
   "repository": {
     "type": "git",
-    "url": "https://github.com/synpuls/turnbox.git",
+    "url": "https://github.com/futaba-soft/turnbox_js.git",
     "directory": "packages/core"
   },
-  "homepage": "https://github.com/synpuls/turnbox#readme",
+  "homepage": "https://github.com/futaba-soft/turnbox_js#readme",
   "bugs": {
-    "url": "https://github.com/synpuls/turnbox/issues"
+    "url": "https://github.com/futaba-soft/turnbox_js/issues"
   },
   "type": "module",
   "exports": {

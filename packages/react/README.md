@@ -1,4 +1,4 @@
-# @synpuls/turnbox-react
+# @futaba-soft/turnbox-react
 
 React adapter for TURNBOX.js. Compound component and `useTurnBox` hook.
 
@@ -7,13 +7,13 @@ Requires React 18 or later.
 ## Installation
 
 ```bash
-npm install @synpuls/turnbox-react
+npm install @futaba-soft/turnbox-react
 ```
 
 ## Compound Component
 
 ```tsx
-import { TurnBox } from "@synpuls/turnbox-react";
+import { TurnBox } from "@futaba-soft/turnbox-react";
 
 const FlipCard = () => (
   <TurnBox.Root faces={2} duration={400}>
@@ -31,7 +31,7 @@ const FlipCard = () => (
 
 ```tsx
 import { useRef } from "react";
-import { TurnBox, type TurnBoxRootHandle } from "@synpuls/turnbox-react";
+import { TurnBox, type TurnBoxRootHandle } from "@futaba-soft/turnbox-react";
 
 const FlipCard = () => {
   const ref = useRef<TurnBoxRootHandle>(null);
@@ -73,7 +73,7 @@ Forwards standard props (`className`, `style`, etc.) to the native `<button>`.
 ## useTurnBox hook
 
 ```tsx
-import { useTurnBox } from "@synpuls/turnbox-react";
+import { useTurnBox } from "@futaba-soft/turnbox-react";
 
 const FlipCard = () => {
   const { containerRef, currentFace, isAnimating, next, prev, goTo } = useTurnBox({

@@ -1,6 +1,6 @@
 import { createContext, useContext } from "react";
-import type { NormalizedOptions } from "@synpuls/turnbox-core";
-import type { AnimationPhase } from "@synpuls/turnbox-core/internal";
+import type { NormalizedOptions } from "@futaba-soft/turnbox-core";
+import type { AnimationPhase } from "@futaba-soft/turnbox-core/internal";
 
 export type { AnimationPhase };
 

@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeEach, afterEach, vi } from "vitest";
-import { createTurnBox } from "@synpuls/turnbox-dom";
+import { createTurnBox } from "@futaba-soft/turnbox-dom";
 
 const DURATION = 200;
 const DELAY = 0;

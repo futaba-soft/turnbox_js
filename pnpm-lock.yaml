@@ -79,16 +79,16 @@ importers:
 
   packages/dom:
     dependencies:
-      '@synpuls/turnbox-core':
+      '@futaba-soft/turnbox-core':
         specifier: workspace:*
         version: link:../core
 
   packages/react:
     dependencies:
-      '@synpuls/turnbox-core':
+      '@futaba-soft/turnbox-core':
         specifier: workspace:^
         version: link:../core
-      '@synpuls/turnbox-dom':
+      '@futaba-soft/turnbox-dom':
         specifier: workspace:*
         version: link:../dom
     devDependencies:
@@ -104,10 +104,10 @@ importers:
 
   packages/vue:
     dependencies:
-      '@synpuls/turnbox-core':
+      '@futaba-soft/turnbox-core':
         specifier: workspace:^
         version: link:../core
-      '@synpuls/turnbox-dom':
+      '@futaba-soft/turnbox-dom':
         specifier: workspace:*
         version: link:../dom
     devDependencies:

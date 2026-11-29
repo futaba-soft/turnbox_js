@@ -37,7 +37,7 @@ jobs:
         working-directory: packages/react
       - run: pnpm pack --pack-destination ../../release-artifacts
         working-directory: packages/vue
-      - run: npm publish release-artifacts/synpuls-turnbox-core-*.tgz --access public
-      - run: npm publish release-artifacts/synpuls-turnbox-dom-*.tgz --access public
-      - run: npm publish release-artifacts/synpuls-turnbox-react-*.tgz --access public
-      - run: npm publish release-artifacts/synpuls-turnbox-vue-*.tgz --access public
+      - run: npm publish release-artifacts/futaba-soft-turnbox-core-*.tgz --access public
+      - run: npm publish release-artifacts/futaba-soft-turnbox-dom-*.tgz --access public
+      - run: npm publish release-artifacts/futaba-soft-turnbox-react-*.tgz --access public
+      - run: npm publish release-artifacts/futaba-soft-turnbox-vue-*.tgz --access public

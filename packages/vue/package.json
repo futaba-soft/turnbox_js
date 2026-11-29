@@ -1,5 +1,5 @@
 {
-  "name": "@synpuls/turnbox-vue",
+  "name": "@futaba-soft/turnbox-vue",
   "version": "0.5.0",
   "description": "Vue TurnBox — CSS3 3D box flip animation compound component and composable for Vue 3",
   "keywords": [
@@ -13,15 +13,15 @@
     "component"
   ],
   "license": "MIT",
-  "author": "synpuls",
+  "author": "futaba-soft",
   "repository": {
     "type": "git",
-    "url": "https://github.com/synpuls/turnbox.git",
+    "url": "https://github.com/futaba-soft/turnbox_js.git",
     "directory": "packages/vue"
   },
-  "homepage": "https://github.com/synpuls/turnbox#readme",
+  "homepage": "https://github.com/futaba-soft/turnbox_js#readme",
   "bugs": {
-    "url": "https://github.com/synpuls/turnbox/issues"
+    "url": "https://github.com/futaba-soft/turnbox_js/issues"
   },
   "type": "module",
   "exports": {
@@ -49,8 +49,8 @@
     "vue": ">=3"
   },
   "dependencies": {
-    "@synpuls/turnbox-core": "workspace:^",
-    "@synpuls/turnbox-dom": "workspace:*"
+    "@futaba-soft/turnbox-core": "workspace:^",
+    "@futaba-soft/turnbox-dom": "workspace:*"
   },
   "devDependencies": {
     "@vue/server-renderer": "^3.5.39",

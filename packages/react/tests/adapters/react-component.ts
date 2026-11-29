@@ -2,8 +2,8 @@ import { vi } from "vitest";
 import { createElement, createRef, StrictMode } from "react";
 import { createRoot, type Root } from "react-dom/client";
 import { act } from "react";
-import { TurnBox } from "@synpuls/turnbox-react";
-import type { TurnBoxRootHandle } from "@synpuls/turnbox-react";
+import { TurnBox } from "@futaba-soft/turnbox-react";
+import type { TurnBoxRootHandle } from "@futaba-soft/turnbox-react";
 import type { TurnBoxTestAdapter, CreateAdapterOptions } from "../../../../tests/adapter.js";
 
 export const createReactComponentAdapter = (options: CreateAdapterOptions): TurnBoxTestAdapter => {

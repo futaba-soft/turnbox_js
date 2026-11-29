@@ -1,13 +1,13 @@
-# @synpuls/turnbox-core
+# @futaba-soft/turnbox-core
 
 Pure geometry and navigation functions for TURNBOX.js. No DOM dependency.
 
-For most use cases, prefer `@synpuls/turnbox-dom`, `@synpuls/turnbox-react`, or `@synpuls/turnbox-vue`.
+For most use cases, prefer `@futaba-soft/turnbox-dom`, `@futaba-soft/turnbox-react`, or `@futaba-soft/turnbox-vue`.
 
 ## Installation
 
 ```bash
-npm install @synpuls/turnbox-core
+npm install @futaba-soft/turnbox-core
 ```
 
 ## API
@@ -17,7 +17,7 @@ npm install @synpuls/turnbox-core
 Fills in defaults and returns a `NormalizedOptions` object.
 
 ```ts
-import { normalizeOptions } from "@synpuls/turnbox-core";
+import { normalizeOptions } from "@futaba-soft/turnbox-core";
 
 const opts = normalizeOptions({ faces: 4, duration: 400 });
 ```
@@ -27,7 +27,7 @@ const opts = normalizeOptions({ faces: 4, duration: 400 });
 Returns the CSS transform values for `faceNum` relative to `currentFace`.
 
 ```ts
-import { normalizeOptions, calcFaceTransform } from "@synpuls/turnbox-core";
+import { normalizeOptions, calcFaceTransform } from "@futaba-soft/turnbox-core";
 
 const opts = normalizeOptions({ faces: 4 });
 const t = calcFaceTransform(1, 2, opts);
@@ -39,18 +39,18 @@ const css = `rotate${t.axis}(${t.deg}deg) translate3d(${t.x}px, ${t.y}px, ${t.z}
 ### DEFAULT_SIZE / DEFAULT_HEIGHT
 
 ```ts
-import { DEFAULT_SIZE, DEFAULT_HEIGHT } from "@synpuls/turnbox-core";
+import { DEFAULT_SIZE, DEFAULT_HEIGHT } from "@futaba-soft/turnbox-core";
 // DEFAULT_SIZE = 200
 // DEFAULT_HEIGHT = 50
 ```
 
 ## Internal API
 
-`@synpuls/turnbox-core/internal` is used across the `@synpuls/turnbox-*` packages and may have breaking changes in minor releases. Direct use from outside the monorepo is not recommended.
+`@futaba-soft/turnbox-core/internal` is used across the `@futaba-soft/turnbox-*` packages and may have breaking changes in minor releases. Direct use from outside the monorepo is not recommended.
 
 ### State machine
 
-Shared reducer for `@synpuls/turnbox-dom`, `-react`, and `-vue`.
+Shared reducer for `@futaba-soft/turnbox-dom`, `-react`, and `-vue`.
 
 ```ts
 import {
@@ -63,7 +63,7 @@ import {
   type TurnBoxAction,
   type AnimationPhase,
   type PendingNav,
-} from "@synpuls/turnbox-core/internal";
+} from "@futaba-soft/turnbox-core/internal";
 ```
 
 | Export | Kind | Description |
@@ -88,7 +88,7 @@ import {
   buildDrainResult,
   type NavigationDecision,
   type DrainResult,
-} from "@synpuls/turnbox-core/internal";
+} from "@futaba-soft/turnbox-core/internal";
 ```
 
 | Export | Kind | Description |

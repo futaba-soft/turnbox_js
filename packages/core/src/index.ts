@@ -1,5 +1,5 @@
-// Public API — intended for users of @synpuls/turnbox-dom, @synpuls/turnbox-react, @synpuls/turnbox-vue,
-// and authors building custom renderers on top of @synpuls/turnbox-core.
+// Public API — intended for users of @futaba-soft/turnbox-dom, @futaba-soft/turnbox-react, @futaba-soft/turnbox-vue,
+// and authors building custom renderers on top of @futaba-soft/turnbox-core.
 
 // Option types
 export type { Axis, Direction, AnimationType, FaceCount, TurnBoxOptions, ReduceAnimation } from "./types.js";

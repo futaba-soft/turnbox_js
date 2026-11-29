@@ -1,5 +1,5 @@
 import { inject, type InjectionKey } from "vue";
-import type { ReduceAnimation } from "@synpuls/turnbox-core";
+import type { ReduceAnimation } from "@futaba-soft/turnbox-core";
 
 export type TurnBoxConfig = { reduceAnimation: ReduceAnimation };
 

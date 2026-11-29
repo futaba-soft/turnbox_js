@@ -1,4 +1,4 @@
-// Re-exports from @synpuls/turnbox-core/internal — state machine now lives in core.
+// Re-exports from @futaba-soft/turnbox-core/internal — state machine now lives in core.
 export type {
   AnimationPhase,
   PendingNav,
@@ -7,11 +7,11 @@ export type {
   AnimatingState,
   TurnBoxState,
   TurnBoxAction,
-} from "@synpuls/turnbox-core/internal";
+} from "@futaba-soft/turnbox-core/internal";
 export {
   INITIAL_STATE,
   reducer,
   toPhase,
   buildGoStepAction,
   buildGoInstantAction,
-} from "@synpuls/turnbox-core/internal";
+} from "@futaba-soft/turnbox-core/internal";

@@ -1,7 +1,7 @@
 import { useCallback } from "react";
 import type React from "react";
-import { calcFaceTransform } from "@synpuls/turnbox-core";
-import type { NormalizedOptions } from "@synpuls/turnbox-core";
+import { calcFaceTransform } from "@futaba-soft/turnbox-core";
+import type { NormalizedOptions } from "@futaba-soft/turnbox-core";
 import { useTurnBoxContext } from "./context.js";
 import type { AnimationPhase } from "./context.js";
 import { toTransformString } from "./utils.js";

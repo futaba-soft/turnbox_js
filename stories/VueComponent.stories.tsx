@@ -1,8 +1,8 @@
 import React, { useEffect, useRef } from "react";
 import type { Meta, StoryObj } from "@storybook/react";
 import { createApp, defineComponent, ref, h } from "vue";
-import { TurnBox as VueTurnBox } from "@synpuls/turnbox-vue";
-import type { TurnBoxRootHandle } from "@synpuls/turnbox-vue";
+import { TurnBox as VueTurnBox } from "@futaba-soft/turnbox-vue";
+import type { TurnBoxRootHandle } from "@futaba-soft/turnbox-vue";
 
 type Args = {
   faces: 2 | 3 | 4;

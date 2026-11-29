@@ -6,23 +6,23 @@ Flat design UI to perform 3D animation — for Vanilla JS, React, and Vue.
 
 <img width="214" height="206" alt="turnbox" src="https://github.com/user-attachments/assets/10c33429-6819-433e-82c6-da3aba6af580" />
 
-**[Demo](https://synpuls.github.io/turnbox_js)**
+**[Demo](https://futaba-soft.github.io/turnbox_js)**
 
 ## Packages
 
 | Package | | README |
 | --- | --- | --- |
-| `@synpuls/turnbox-dom` | Vanilla JS | [README](packages/dom/README.md) |
-| `@synpuls/turnbox-react` | React | [README](packages/react/README.md) |
-| `@synpuls/turnbox-vue` | Vue | [README](packages/vue/README.md) |
-| `@synpuls/turnbox-core` | Pure functions, no DOM dependency | [README](packages/core/README.md) |
+| `@futaba-soft/turnbox-dom` | Vanilla JS | [README](packages/dom/README.md) |
+| `@futaba-soft/turnbox-react` | React | [README](packages/react/README.md) |
+| `@futaba-soft/turnbox-vue` | Vue | [README](packages/vue/README.md) |
+| `@futaba-soft/turnbox-core` | Pure functions, no DOM dependency | [README](packages/core/README.md) |
 
 ## Installation
 
 ```bash
-npm install @synpuls/turnbox-dom    # Vanilla JS
-npm install @synpuls/turnbox-react  # React
-npm install @synpuls/turnbox-vue    # Vue
+npm install @futaba-soft/turnbox-dom    # Vanilla JS
+npm install @futaba-soft/turnbox-react  # React
+npm install @futaba-soft/turnbox-vue    # Vue
 ```
 
 ## Quick Start
@@ -39,7 +39,7 @@ npm install @synpuls/turnbox-vue    # Vue
 ```
 
 ```js
-import { createTurnBox } from "@synpuls/turnbox-dom";
+import { createTurnBox } from "@futaba-soft/turnbox-dom";
 
 const box = createTurnBox(document.getElementById("box"), {
   faces: 4,
@@ -58,7 +58,7 @@ box.goTo(3);
 #### React
 
 ```tsx
-import { TurnBox } from "@synpuls/turnbox-react";
+import { TurnBox } from "@futaba-soft/turnbox-react";
 
 const FlipCard = () => (
   <TurnBox.Root faces={2} duration={400}>
@@ -87,7 +87,7 @@ const FlipCard = () => (
 </template>
 
 <script setup>
-import { TurnBox } from "@synpuls/turnbox-vue";
+import { TurnBox } from "@futaba-soft/turnbox-vue";
 </script>
 ```
 

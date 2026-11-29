@@ -1,7 +1,7 @@
 import React, { useRef, useState } from "react";
 import type { Meta, StoryObj } from "@storybook/react";
-import { TurnBox } from "@synpuls/turnbox-react";
-import type { TurnBoxOptions, TurnBoxRootHandle } from "@synpuls/turnbox-react";
+import { TurnBox } from "@futaba-soft/turnbox-react";
+import type { TurnBoxOptions, TurnBoxRootHandle } from "@futaba-soft/turnbox-react";
 
 type Args = {
   faces: 2 | 3 | 4;

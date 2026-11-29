@@ -7,6 +7,10 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Changed
+
+- **Package scope moved to `@futaba-soft`**: the packages are now published as `@futaba-soft/turnbox-core`, `@futaba-soft/turnbox-dom`, `@futaba-soft/turnbox-react`, and `@futaba-soft/turnbox-vue` following the GitHub account rename from `synpuls` to `futaba-soft`. Replace `@synpuls/turnbox-*` imports and dependencies with the new names; the API is unchanged.
+
 ## [0.5.0] — 2026-07-14
 
 ### Added

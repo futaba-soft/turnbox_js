@@ -1,5 +1,5 @@
 {
-  "name": "@synpuls/turnbox-react",
+  "name": "@futaba-soft/turnbox-react",
   "version": "0.5.0",
   "description": "React TurnBox — CSS3 3D box flip animation compound component and hook for React 18+",
   "keywords": [
@@ -13,15 +13,15 @@
     "component"
   ],
   "license": "MIT",
-  "author": "synpuls",
+  "author": "futaba-soft",
   "repository": {
     "type": "git",
-    "url": "https://github.com/synpuls/turnbox.git",
+    "url": "https://github.com/futaba-soft/turnbox_js.git",
     "directory": "packages/react"
   },
-  "homepage": "https://github.com/synpuls/turnbox#readme",
+  "homepage": "https://github.com/futaba-soft/turnbox_js#readme",
   "bugs": {
-    "url": "https://github.com/synpuls/turnbox/issues"
+    "url": "https://github.com/futaba-soft/turnbox_js/issues"
   },
   "type": "module",
   "exports": {
@@ -49,8 +49,8 @@
     "react": ">=18"
   },
   "dependencies": {
-    "@synpuls/turnbox-core": "workspace:^",
-    "@synpuls/turnbox-dom": "workspace:*"
+    "@futaba-soft/turnbox-core": "workspace:^",
+    "@futaba-soft/turnbox-dom": "workspace:*"
   },
   "devDependencies": {
     "@types/react": "^19.2.17",

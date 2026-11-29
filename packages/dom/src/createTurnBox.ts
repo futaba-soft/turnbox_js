@@ -12,7 +12,7 @@ import {
   type TurnBoxState,
   type TurnBoxAction,
   type PendingNav,
-} from "@synpuls/turnbox-core/internal";
+} from "@futaba-soft/turnbox-core/internal";
 import { toTransformString } from "./css.js";
 
 export type TurnBoxInstance = {
@@ -26,7 +26,7 @@ export type TurnBoxInstance = {
 
 type DomOptions = TurnBoxOptions & { ariaLabel?: string; reduceAnimation?: ReduceAnimation };
 
-// Animation state machine — shared with React and Vue via @synpuls/turnbox-core/internal.
+// Animation state machine — shared with React and Vue via @futaba-soft/turnbox-core/internal.
 // idle:      not animating; displayFace is the settled face.
 // settling:  instant transition in-flight (doAnimate:false); timer fires to release isAnimating.
 // animating: CSS transition in progress; from/to tracked in state.queue holds navigations

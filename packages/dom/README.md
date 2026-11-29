@@ -1,11 +1,11 @@
-# @synpuls/turnbox-dom
+# @futaba-soft/turnbox-dom
 
 Vanilla JS adapter for TURNBOX.js.
 
 ## Installation
 
 ```bash
-npm install @synpuls/turnbox-dom
+npm install @futaba-soft/turnbox-dom
 ```
 
 ## Usage
@@ -20,7 +20,7 @@ npm install @synpuls/turnbox-dom
 ```
 
 ```js
-import { createTurnBox } from "@synpuls/turnbox-dom";
+import { createTurnBox } from "@futaba-soft/turnbox-dom";
 
 const box = createTurnBox(document.getElementById("box"), {
   faces: 4,

@@ -1,7 +1,7 @@
 import React, { useRef, useState, useEffect } from "react";
 import type { Meta, StoryObj } from "@storybook/react";
-import { TurnBox } from "@synpuls/turnbox-react";
-import type { TurnBoxRootHandle } from "@synpuls/turnbox-react";
+import { TurnBox } from "@futaba-soft/turnbox-react";
+import type { TurnBoxRootHandle } from "@futaba-soft/turnbox-react";
 
 const PALETTE = [
   "#e74c3c", "#c0392b", "#e67e22", "#d35400", "#f1c40f", "#f39c12",

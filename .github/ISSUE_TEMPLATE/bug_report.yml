@@ -11,10 +11,10 @@ body:
     attributes:
       label: Package
       options:
-        - "@synpuls/turnbox-dom"
-        - "@synpuls/turnbox-react"
-        - "@synpuls/turnbox-vue"
-        - "@synpuls/turnbox-core"
+        - "@futaba-soft/turnbox-dom"
+        - "@futaba-soft/turnbox-react"
+        - "@futaba-soft/turnbox-vue"
+        - "@futaba-soft/turnbox-core"
     validations:
       required: true
 

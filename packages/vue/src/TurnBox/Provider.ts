@@ -1,5 +1,5 @@
 import { defineComponent, provide, reactive, watchEffect, type PropType } from "vue";
-import type { ReduceAnimation } from "@synpuls/turnbox-core";
+import type { ReduceAnimation } from "@futaba-soft/turnbox-core";
 import { TurnBoxConfigKey, type TurnBoxConfig } from "./configContext.js";
 
 export const Provider = defineComponent({

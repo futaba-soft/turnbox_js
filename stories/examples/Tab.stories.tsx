@@ -1,7 +1,7 @@
 import React, { useEffect, useRef } from "react";
 import type { Meta, StoryObj } from "@storybook/react";
-import { TurnBox } from "@synpuls/turnbox-react";
-import type { TurnBoxRootHandle } from "@synpuls/turnbox-react";
+import { TurnBox } from "@futaba-soft/turnbox-react";
+import type { TurnBoxRootHandle } from "@futaba-soft/turnbox-react";
 
 const TAB_LABELS = ["TAB1", "TAB2", "TAB3"];
 const CONTENT_LABELS = ["CONTENT 1", "CONTENT 2", "CONTENT 3"];

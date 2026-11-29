@@ -1,4 +1,4 @@
-# @synpuls/turnbox-vue
+# @futaba-soft/turnbox-vue
 
 Vue adapter for TURNBOX.js. Compound component and `useTurnBox` composable.
 
@@ -7,7 +7,7 @@ Requires Vue 3 or later.
 ## Installation
 
 ```bash
-npm install @synpuls/turnbox-vue
+npm install @futaba-soft/turnbox-vue
 ```
 
 ## Compound Component
@@ -25,7 +25,7 @@ npm install @synpuls/turnbox-vue
 </template>
 
 <script setup>
-import { TurnBox } from "@synpuls/turnbox-vue";
+import { TurnBox } from "@futaba-soft/turnbox-vue";
 </script>
 ```
 
@@ -45,7 +45,7 @@ import { TurnBox } from "@synpuls/turnbox-vue";
 
 <script setup>
 import { ref } from "vue";
-import { TurnBox, type TurnBoxRootHandle } from "@synpuls/turnbox-vue";
+import { TurnBox, type TurnBoxRootHandle } from "@futaba-soft/turnbox-vue";
 
 const handle = ref<TurnBoxRootHandle | null>(null);
 </script>
@@ -74,7 +74,7 @@ Forwards standard attrs (`class`, `style`, etc.) to the native `<button>`.
 
 ```vue
 <script setup>
-import { useTurnBox } from "@synpuls/turnbox-vue";
+import { useTurnBox } from "@futaba-soft/turnbox-vue";
 
 const { containerRef, currentFace, isAnimating, next, prev, goTo } = useTurnBox({
   faces: 2,

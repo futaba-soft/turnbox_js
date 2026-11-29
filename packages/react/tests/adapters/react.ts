@@ -2,7 +2,7 @@ import { vi } from "vitest";
 import { createElement, StrictMode, useEffect } from "react";
 import { createRoot, type Root } from "react-dom/client";
 import { act } from "react";
-import { useTurnBox, TurnBox } from "@synpuls/turnbox-react";
+import { useTurnBox, TurnBox } from "@futaba-soft/turnbox-react";
 import type { TurnBoxTestAdapter, CreateAdapterOptions } from "../../../../tests/adapter.js";
 
 let counter = 0;

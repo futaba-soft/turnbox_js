@@ -12,8 +12,8 @@ import {
   type VNode,
   type PropType,
 } from "vue";
-import { normalizeOptions, DEFAULT_SIZE, DEFAULT_HEIGHT } from "@synpuls/turnbox-core";
-import type { NormalizedOptions } from "@synpuls/turnbox-core";
+import { normalizeOptions, DEFAULT_SIZE, DEFAULT_HEIGHT } from "@futaba-soft/turnbox-core";
+import type { NormalizedOptions } from "@futaba-soft/turnbox-core";
 import {
   FOCUSABLE,
   INITIAL_STATE,
@@ -21,8 +21,8 @@ import {
   toPhase,
   planNavigation,
   buildDrainResult,
-} from "@synpuls/turnbox-core/internal";
-import type { TurnBoxState, TurnBoxAction, PendingNav } from "@synpuls/turnbox-core/internal";
+} from "@futaba-soft/turnbox-core/internal";
+import type { TurnBoxState, TurnBoxAction, PendingNav } from "@futaba-soft/turnbox-core/internal";
 import { TurnBoxContextKey } from "./context.js";
 import { Face } from "./Face.js";
 import { injectTurnBoxConfig } from "./configContext.js";

@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { createTurnBox, type TurnBoxInstance } from "@synpuls/turnbox-dom";
-import type { TurnBoxOptions } from "@synpuls/turnbox-core";
+import { createTurnBox, type TurnBoxInstance } from "@futaba-soft/turnbox-dom";
+import type { TurnBoxOptions } from "@futaba-soft/turnbox-core";
 import { useTurnBoxConfig } from "./TurnBox/ConfigContext.js";
 
 export type UseTurnBoxReturn = {

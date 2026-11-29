@@ -2,8 +2,8 @@ import { describe, it, expect, beforeEach, afterEach, vi } from "vitest";
 import { createElement, createRef } from "react";
 import { createRoot } from "react-dom/client";
 import { act } from "react";
-import { TurnBox } from "@synpuls/turnbox-react";
-import type { TurnBoxRootHandle } from "@synpuls/turnbox-react";
+import { TurnBox } from "@futaba-soft/turnbox-react";
+import type { TurnBoxRootHandle } from "@futaba-soft/turnbox-react";
 import { useTurnBoxContext } from "../src/TurnBox/context.js";
 
 beforeEach(() => vi.useFakeTimers());

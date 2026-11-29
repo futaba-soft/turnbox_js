@@ -1,6 +1,6 @@
 import React from "react";
 import type { Preview } from "@storybook/react";
-import { TurnBox } from "@synpuls/turnbox-react";
+import { TurnBox } from "@futaba-soft/turnbox-react";
 
 const preview: Preview = {
   decorators: [

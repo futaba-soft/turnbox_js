@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { normalizeOptions } from "@synpuls/turnbox-core";
+import { normalizeOptions } from "@futaba-soft/turnbox-core";
 import {
   INITIAL_STATE,
   reducer,
@@ -8,8 +8,8 @@ import {
   resolveNavigation,
   planNavigation,
   buildDrainResult,
-} from "@synpuls/turnbox-core/internal";
-import type { TurnBoxState } from "@synpuls/turnbox-core/internal";
+} from "@futaba-soft/turnbox-core/internal";
+import type { TurnBoxState } from "@futaba-soft/turnbox-core/internal";
 
 // ─── Helpers ──────────────────────────────────────────────────────────────────
 

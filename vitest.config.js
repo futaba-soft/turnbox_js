@@ -5,11 +5,11 @@ export default defineConfig({
   resolve: {
     alias: [
       // subpath must come before the base package entry
-      { find: "@synpuls/turnbox-core/internal", replacement: resolve("./packages/core/src/internal.ts") },
-      { find: "@synpuls/turnbox-core", replacement: resolve("./packages/core/src/index.ts") },
-      { find: "@synpuls/turnbox-dom", replacement: resolve("./packages/dom/src/index.ts") },
-      { find: "@synpuls/turnbox-react", replacement: resolve("./packages/react/src/index.ts") },
-      { find: "@synpuls/turnbox-vue", replacement: resolve("./packages/vue/src/index.ts") },
+      { find: "@futaba-soft/turnbox-core/internal", replacement: resolve("./packages/core/src/internal.ts") },
+      { find: "@futaba-soft/turnbox-core", replacement: resolve("./packages/core/src/index.ts") },
+      { find: "@futaba-soft/turnbox-dom", replacement: resolve("./packages/dom/src/index.ts") },
+      { find: "@futaba-soft/turnbox-react", replacement: resolve("./packages/react/src/index.ts") },
+      { find: "@futaba-soft/turnbox-vue", replacement: resolve("./packages/vue/src/index.ts") },
     ],
   },
   test: {

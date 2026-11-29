@@ -5,8 +5,8 @@ import {
   INITIAL_STATE,
   buildGoStepAction,
   buildGoInstantAction,
-} from "@synpuls/turnbox-core/internal";
-import type { TurnBoxState } from "@synpuls/turnbox-core/internal";
+} from "@futaba-soft/turnbox-core/internal";
+import type { TurnBoxState } from "@futaba-soft/turnbox-core/internal";
 
 // ─── Helpers ──────────────────────────────────────────────────────────────────
 

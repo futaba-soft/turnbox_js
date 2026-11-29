@@ -8,11 +8,11 @@ const config: StorybookConfig = {
   framework: { name: "@storybook/react-vite", options: {} },
   async viteFinal(config) {
     const aliases = [
-      { find: "@synpuls/turnbox-core/internal", replacement: r("packages/core/src/internal.ts") },
-      { find: "@synpuls/turnbox-core", replacement: r("packages/core/src/index.ts") },
-      { find: "@synpuls/turnbox-dom", replacement: r("packages/dom/src/index.ts") },
-      { find: "@synpuls/turnbox-react", replacement: r("packages/react/src/index.ts") },
-      { find: "@synpuls/turnbox-vue", replacement: r("packages/vue/src/index.ts") },
+      { find: "@futaba-soft/turnbox-core/internal", replacement: r("packages/core/src/internal.ts") },
+      { find: "@futaba-soft/turnbox-core", replacement: r("packages/core/src/index.ts") },
+      { find: "@futaba-soft/turnbox-dom", replacement: r("packages/dom/src/index.ts") },
+      { find: "@futaba-soft/turnbox-react", replacement: r("packages/react/src/index.ts") },
+      { find: "@futaba-soft/turnbox-vue", replacement: r("packages/vue/src/index.ts") },
     ];
     config.resolve ??= {};
     config.resolve.alias = [

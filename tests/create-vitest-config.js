@@ -9,8 +9,8 @@ export const createVitestConfig = (importMetaUrl, extraAliases = []) =>
   defineConfig({
     resolve: {
       alias: [
-        { find: "@synpuls/turnbox-core/internal", replacement: r(importMetaUrl, "../core/src/internal.ts") },
-        { find: "@synpuls/turnbox-core",           replacement: r(importMetaUrl, "../core/src/index.ts") },
+        { find: "@futaba-soft/turnbox-core/internal", replacement: r(importMetaUrl, "../core/src/internal.ts") },
+        { find: "@futaba-soft/turnbox-core",           replacement: r(importMetaUrl, "../core/src/index.ts") },
         ...extraAliases,
       ],
     },

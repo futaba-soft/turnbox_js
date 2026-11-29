@@ -3,7 +3,7 @@
 ## Setup
 
 ```bash
-git clone https://github.com/synpuls/turnbox.git
+git clone https://github.com/futaba-soft/turnbox_js.git
 cd turnbox
 pnpm install
 ```

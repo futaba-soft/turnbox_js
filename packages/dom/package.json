@@ -1,5 +1,5 @@
 {
-  "name": "@synpuls/turnbox-dom",
+  "name": "@futaba-soft/turnbox-dom",
   "version": "0.5.0",
   "description": "Vanilla JS TurnBox — CSS3 3D box flip animation for the browser",
   "keywords": [
@@ -12,15 +12,15 @@
     "dom"
   ],
   "license": "MIT",
-  "author": "synpuls",
+  "author": "futaba-soft",
   "repository": {
     "type": "git",
-    "url": "https://github.com/synpuls/turnbox.git",
+    "url": "https://github.com/futaba-soft/turnbox_js.git",
     "directory": "packages/dom"
   },
-  "homepage": "https://github.com/synpuls/turnbox#readme",
+  "homepage": "https://github.com/futaba-soft/turnbox_js#readme",
   "bugs": {
-    "url": "https://github.com/synpuls/turnbox/issues"
+    "url": "https://github.com/futaba-soft/turnbox_js/issues"
   },
   "type": "module",
   "exports": {
@@ -45,6 +45,6 @@
     "access": "public"
   },
   "dependencies": {
-    "@synpuls/turnbox-core": "workspace:*"
+    "@futaba-soft/turnbox-core": "workspace:*"
   }
 }

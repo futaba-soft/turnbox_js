@@ -1,6 +1,6 @@
 import { onMounted, onUnmounted, ref, watch, type Ref } from "vue";
-import { createTurnBox, type TurnBoxInstance } from "@synpuls/turnbox-dom";
-import type { TurnBoxOptions } from "@synpuls/turnbox-core";
+import { createTurnBox, type TurnBoxInstance } from "@futaba-soft/turnbox-dom";
+import type { TurnBoxOptions } from "@futaba-soft/turnbox-core";
 import { injectTurnBoxConfig } from "./TurnBox/configContext.js";
 
 export type UseTurnBoxReturn = {

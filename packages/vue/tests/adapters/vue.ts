@@ -1,7 +1,7 @@
 import { vi } from "vitest";
 import { defineComponent, h, nextTick, type Ref } from "vue";
 import { mount } from "@vue/test-utils";
-import { useTurnBox, TurnBox } from "@synpuls/turnbox-vue";
+import { useTurnBox, TurnBox } from "@futaba-soft/turnbox-vue";
 import type { TurnBoxTestAdapter, CreateAdapterOptions } from "../../../../tests/adapter.js";
 
 let counter = 0;
