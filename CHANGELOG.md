@@ -9,7 +9,7 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 ### Changed
 
-- **Package scope moved to `@futaba-soft`**: the packages are now published as `@futaba-soft/turnbox-core`, `@futaba-soft/turnbox-dom`, `@futaba-soft/turnbox-react`, and `@futaba-soft/turnbox-vue` following the GitHub account rename from `synpuls` to `futaba-soft`. Replace `@synpuls/turnbox-*` imports and dependencies with the new names; the API is unchanged.
+- **Package scope moved to `@futaba-soft`**: the packages are now published as `@futaba-soft/turnbox-core`, `@futaba-soft/turnbox-dom`, `@futaba-soft/turnbox-react`, and `@futaba-soft/turnbox-vue` following the GitHub account rename to `futaba-soft`. In `turnbox-*` imports and dependencies, replace the previous account's scope with `@futaba-soft`; the API is unchanged.
 
 ## [0.5.0] — 2026-07-14
 
@@ -74,16 +74,18 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 ### Added
 
-- `@synpuls/turnbox-dom` — Vanilla JS adapter with `createTurnBox()`
-- `@synpuls/turnbox-react` — React compound component (`TurnBox.Root / Face / Button`) and `useTurnBox` hook
-- `@synpuls/turnbox-vue` — Vue compound component (`TurnBox.Root / Face / Button`) and `useTurnBox` composable
-- `@synpuls/turnbox-core` — Pure geometry and navigation functions for custom renderers
+Published under the previous account's npm scope (see Unreleased).
 
-[Unreleased]: https://github.com/synpuls/turnbox/compare/v0.5.0...HEAD
-[0.5.0]: https://github.com/synpuls/turnbox/compare/v0.4.0...v0.5.0
-[0.4.0]: https://github.com/synpuls/turnbox/compare/v0.3.0...v0.4.0
-[0.3.0]: https://github.com/synpuls/turnbox/compare/v0.2.2...v0.3.0
-[0.2.2]: https://github.com/synpuls/turnbox/compare/v0.2.1...v0.2.2
-[0.2.1]: https://github.com/synpuls/turnbox/compare/v0.2.0...v0.2.1
-[0.2.0]: https://github.com/synpuls/turnbox/compare/v0.1.0...v0.2.0
-[0.1.0]: https://github.com/synpuls/turnbox/releases/tag/v0.1.0
+- `turnbox-dom` — Vanilla JS adapter with `createTurnBox()`
+- `turnbox-react` — React compound component (`TurnBox.Root / Face / Button`) and `useTurnBox` hook
+- `turnbox-vue` — Vue compound component (`TurnBox.Root / Face / Button`) and `useTurnBox` composable
+- `turnbox-core` — Pure geometry and navigation functions for custom renderers
+
+[Unreleased]: https://github.com/futaba-soft/turnbox_js/compare/v0.5.0...HEAD
+[0.5.0]: https://github.com/futaba-soft/turnbox_js/compare/v0.4.0...v0.5.0
+[0.4.0]: https://github.com/futaba-soft/turnbox_js/compare/v0.3.0...v0.4.0
+[0.3.0]: https://github.com/futaba-soft/turnbox_js/compare/v0.2.2...v0.3.0
+[0.2.2]: https://github.com/futaba-soft/turnbox_js/compare/v0.2.1...v0.2.2
+[0.2.1]: https://github.com/futaba-soft/turnbox_js/compare/v0.2.0...v0.2.1
+[0.2.0]: https://github.com/futaba-soft/turnbox_js/compare/v0.1.0...v0.2.0
+[0.1.0]: https://github.com/futaba-soft/turnbox_js/releases/tag/v0.1.0
